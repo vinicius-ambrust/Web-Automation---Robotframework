@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.7 on win32)" generated="2025-09-17T10:39:36.059045" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="c:\Users\Rafael\Documents\ESTUDOS\robot_selenium_udemy\Tests">
+<suite id="s1-s1" name="Crm" source="c:\Users\Rafael\Documents\ESTUDOS\robot_selenium_udemy\Tests\Crm.robot">
+<test id="s1-s1-t1" name="Should be able to add new costumer" line="12">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-09-17T10:39:36.944036" level="INFO">Starting the testcase</msg>
+<arg>Starting the testcase</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-09-17T10:39:36.943427" elapsed="0.014412"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:36.963213" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/'.</msg>
+<arg>https://automationplayground.com/crm/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-17T10:39:36.962476" elapsed="4.289828"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:41.294979" level="INFO">Current page contains text 'Customers Are Priority One!'.</msg>
+<arg>text=Customers Are Priority One!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-17T10:39:41.253309" elapsed="0.042177"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:41.298642" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:41.297732" elapsed="0.784582"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:42.144100" level="INFO">Current page contains text 'Login'.</msg>
+<arg>text=Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-17T10:39:42.084217" elapsed="0.060496"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:42.150830" level="INFO">Typing text 'viniambrust2003@gmail.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>viniambrust2003@gmail.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:42.150104" elapsed="1.148322"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:43.304933" level="INFO">Typing text 'teste' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>teste</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:43.302499" elapsed="0.293627"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:43.611784" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:43.611111" elapsed="1.500280"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:45.262633" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>text=Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-17T10:39:45.133613" elapsed="0.129595"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:45.278731" level="INFO">Clicking link 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:45.278021" elapsed="1.526875"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:46.851561" level="INFO">Current page contains text 'Add Customer'.</msg>
+<arg>text=Add Customer</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-17T10:39:46.808677" elapsed="0.043368"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:46.856454" level="INFO">Typing text 'viniambrust2003@gmail.com' into text field 'id=EmailAddress'.</msg>
+<arg>id=EmailAddress</arg>
+<arg>viniambrust2003@gmail.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:46.855779" elapsed="0.540354"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:47.398038" level="INFO">Typing text 'Vinicius' into text field 'id=FirstName'.</msg>
+<arg>id=FirstName</arg>
+<arg>Vinicius</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:47.397382" elapsed="0.281803"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:47.681148" level="INFO">Typing text 'Ambrust' into text field 'id=LastName'.</msg>
+<arg>id=LastName</arg>
+<arg>Ambrust</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:47.680262" elapsed="0.553828"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:48.253869" level="INFO">Typing text 'Indaiatuba' into text field 'id=City'.</msg>
+<arg>id=City</arg>
+<arg>Indaiatuba</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:48.252302" elapsed="0.482795"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:48.738930" level="INFO">Selecting options from selection list 'id=StateOrRegion' by value TX.</msg>
+<arg>id=StateOrRegion</arg>
+<arg>TX</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-09-17T10:39:48.736165" elapsed="0.461519"/>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:49.211280" level="INFO">Selecting 'male' from radio button 'gender'.</msg>
+<arg>gender</arg>
+<arg>male</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2025-09-17T10:39:49.210611" elapsed="0.244559"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:49.465749" level="INFO">Selecting checkbox 'promos-name'.</msg>
+<arg>locator=promos-name</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:49.465018" elapsed="0.294488"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T10:39:49.761920" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T10:39:49.761263" elapsed="0.736296"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-17T10:39:53.511539" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-17T10:39:50.510247" elapsed="3.002312"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-17T10:39:53.535775" elapsed="2.536966"/>
+</kw>
+<doc>This is some basic info about the test</doc>
+<tag>1006</tag>
+<tag>Contacts</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2025-09-17T10:39:36.932115" elapsed="19.142597"/>
+</test>
+<doc>This is some basic info about the whole suite</doc>
+<status status="PASS" start="2025-09-17T10:39:36.158392" elapsed="19.925275"/>
+</suite>
+<status status="PASS" start="2025-09-17T10:39:36.069434" elapsed="20.026253"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">1006</stat>
+<stat pass="1" fail="0" skip="0">Contacts</stat>
+<stat pass="1" fail="0" skip="0">Smoke</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Crm" id="s1-s1" pass="1" fail="0" skip="0">Tests.Crm</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
