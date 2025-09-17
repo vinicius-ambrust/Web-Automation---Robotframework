@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.7 on win32)" generated="2025-09-17T17:07:32.490237" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="c:\Users\Rafael\Documents\ESTUDOS\amazon_robot\Tests">
+<suite id="s1-s1" name="Demo" source="c:\Users\Rafael\Documents\ESTUDOS\amazon_robot\Tests\Demo.robot">
+<test id="s1-s1-t1" name="User must sign in to check out" line="8">
+<kw name="Begin Web Test (common)">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:33.101301" level="INFO">Opening browser 'Chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-17T17:07:33.100508" elapsed="2.565015"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:07:33.097467" elapsed="2.568587"/>
+</kw>
+<kw name="Search for products">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:35.678816" level="INFO">Opening url 'https://www.amazon.com'</msg>
+<arg>https://www.amazon.com</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-09-17T17:07:35.678305" elapsed="1.436411"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:37.116618" level="INFO">Clicking button 'Continue shopping'.</msg>
+<arg>Continue shopping</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:07:37.115451" elapsed="0.214038"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:37.330797" level="INFO">Typing text 'Coffee' into text field '//*[@id="twotabsearchtextbox"]'.</msg>
+<arg>//*[@id="twotabsearchtextbox"]</arg>
+<arg>Coffee</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:07:37.329874" elapsed="6.839810"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:44.170955" level="INFO">Clicking button '//*[@id="nav-search-submit-button"]'.</msg>
+<arg>//*[@id="nav-search-submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:07:44.170312" elapsed="8.709732"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Resultados</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-17T17:07:52.880650" elapsed="0.184820"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:07:35.677362" elapsed="17.388537"/>
+</kw>
+<kw name="Select product from search results">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:07:53.085528" level="INFO">Clicking link '//*[@id="a-autoid-1-announce"]'.</msg>
+<arg>//*[@id="a-autoid-1-announce"]</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:07:53.084926" elapsed="12.347519"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Adicionar à Lista</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-17T17:08:05.432946" elapsed="0.264973"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:08:05.699048" level="INFO">Clicking link '//*[@id="wishListMainButton"]/span/a'.</msg>
+<arg>//*[@id="wishListMainButton"]/span/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:08:05.698455" elapsed="3.142722"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Faça login ou crie uma conta</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-17T17:08:08.841909" elapsed="0.039601"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:07:53.084094" elapsed="15.797842"/>
+</kw>
+<kw name="Insert your Email">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:08:08.886933" level="INFO">Typing text 'viniambrust2003@gmail.com' into text field '//*[@id="ap_email_login"]'.</msg>
+<arg>//*[@id="ap_email_login"]</arg>
+<arg>viniambrust2003@gmail.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:08:08.886414" elapsed="0.663061"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-17T17:08:09.550551" level="INFO">Clicking button '//*[@id="continue"]/span/input'.</msg>
+<arg>//*[@id="continue"]/span/input</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-17T17:08:09.549992" elapsed="2.437281"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:08:08.885623" elapsed="3.102126"/>
+</kw>
+<kw name="End the test">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-17T17:08:11.997988" elapsed="2.762256"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:08:11.997023" elapsed="2.763653"/>
+</kw>
+<status status="PASS" start="2025-09-17T17:07:33.094425" elapsed="41.668024"/>
+</test>
+<doc>This is some basic info about the shole suite</doc>
+<status status="PASS" start="2025-09-17T17:07:32.563105" elapsed="42.205335"/>
+</suite>
+<status status="PASS" start="2025-09-17T17:07:32.500649" elapsed="42.276333"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Demo" id="s1-s1" pass="1" fail="0" skip="0">Tests.Demo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
